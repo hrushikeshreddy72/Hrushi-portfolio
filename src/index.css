@@ -2,8 +2,12 @@
 @tailwind components;
 @tailwind utilities;
 
+html {
+  scroll-behavior: smooth;
+}
+
 :root {
-  --accent: #06b6d4;
+  --accent: #15803d;
 }
 html, body, #root {
   height: 100%;
@@ -27,4 +31,76 @@ html, body, #root {
   .project-grid {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 5px rgba(21, 128, 61, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(21, 128, 61, 0.8);
+  }
+  100% {
+    box-shadow: 0 0 5px rgba(21, 128, 61, 0.5);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.8s ease-out;
+}
+
+.animate-typing {
+  overflow: hidden;
+  border-right: 2px solid #15803d;
+  white-space: nowrap;
+  animation: typing 3s steps(40, end), blink-caret 0.75s step-end infinite;
+}
+
+@keyframes blink-caret {
+  from, to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: #15803d;
+  }
+}
+
+.animate-glow:hover {
+  animation: glow 2s ease-in-out infinite;
 }

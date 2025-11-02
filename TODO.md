@@ -1,24 +1,10 @@
-# Portfolio Setup and Customization TODO
+# Portfolio Single-Page Conversion TODO
 
-## Completed
-- [x] Install Node.js
-- [x] Install Git
-- [x] Download and extract the portfolio template
-- [x] Install dependencies (npm install)
-
-## In Progress
-- [ ] Replace "Navya" with "Nikhil" in all files
-- [ ] Update GitHub username from "NavyaKodudhala" to appropriate username
-- [ ] Test the application locally
-- [ ] Build the application for production
-- [ ] Deploy to Vercel
-
-## Pending
-- [ ] Update Hero component
-- [ ] Update About page
-- [ ] Update Footer
-- [ ] Update Projects page
-- [ ] Update Home page
-- [ ] Update GitHub username in ProjectsList components
-- [ ] Run npm run build
-- [ ] Deploy to Vercel
+## Tasks
+- [x] Modify App.jsx to remove routing and render only Home component
+- [x] Update Home.jsx to include About, Projects, and Contact sections with IDs
+- [x] Update Header.jsx to use anchor links for scrolling navigation
+- [x] Add smooth scrolling behavior to CSS
+- [x] Update Call to Action button to scroll to contact section
+- [ ] Test navigation scrolling to each section
+- [ ] Verify all sections display correctly on the single page
